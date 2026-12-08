@@ -84,7 +84,9 @@ Assets/
 
 ## Скриншоты
 
-в работе
+<img width="1440" height="900" alt="scene" src="https://github.com/user-attachments/assets/815355be-ba58-4a4e-b5fe-fc0da77bfb56" />
+<img width="1440" height="900" alt="gameinprocess" src="https://github.com/user-attachments/assets/efdc99fe-498a-463b-bb91-456067507c7a" />
+
 
 ## Тестирование
 
